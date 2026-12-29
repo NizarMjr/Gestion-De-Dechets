@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    style="@style/Conteneur"
+    android:fitsSystemWindows="true"
+    android:theme="@style/Overlay.Vert">
+    <ImageButton
+        android:id="@+id/btnRetour"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_cercle"
+        android:foreground="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_retour"
+        android:scaleType="center"
+        android:contentDescription="Retour" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mes signalements"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16sp"
+        android:textColor="?attr/colorPrimary" />
+
+    <TextView
+        android:id="@+id/vide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chargement…" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/liste"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="12dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</LinearLayout>

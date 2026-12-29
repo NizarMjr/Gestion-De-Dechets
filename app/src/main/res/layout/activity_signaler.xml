@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:theme="@style/Overlay.Vert" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/Conteneur">
+        <ImageButton
+            android:id="@+id/btnRetour"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_cercle"
+            android:foreground="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_retour"
+            android:scaleType="center"
+            android:contentDescription="Retour" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Signaler un déchet" android:textSize="26sp" android:textStyle="bold" android:textColor="?attr/colorPrimary"/>
+        <ImageView android:id="@+id/apercu" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginTop="16dp" android:background="#332E7D32" android:scaleType="centerCrop" android:contentDescription="Photo du déchet"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnCamera" android:text="📷 Prendre une photo" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="56dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnGalerie" android:text="🖼️ Choisir dans la galerie" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="56dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnPosition" android:text="📍 Obtenir ma position" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="56dp"/>
+        <TextView android:id="@+id/txtPosition" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Position non définie"/>
+        <EditText android:id="@+id/description" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="3" android:gravity="top" android:layout_marginTop="16dp" android:hint="Description" android:inputType="textMultiLine"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnEnvoyer" android:text="Envoyer le signalement" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="56dp"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnAnnuler" android:text="Annuler" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="56dp"/>
+    </LinearLayout>
+</ScrollView>

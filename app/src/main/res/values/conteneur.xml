@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marge_ecran">20dp</dimen>
+    <dimen name="marge_haut">16dp</dimen>
+    <dimen name="espace_cartes">12dp</dimen>
+
+    <style name="Conteneur">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">@dimen/marge_ecran</item>
+        <item name="android:paddingEnd">@dimen/marge_ecran</item>
+        <item name="android:paddingTop">@dimen/marge_haut</item>
+        <item name="android:paddingBottom">@dimen/marge_haut</item>
+    </style>
+</resources>
