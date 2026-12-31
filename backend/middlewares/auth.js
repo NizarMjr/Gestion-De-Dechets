@@ -7,6 +7,7 @@ exports.connecte = (req, res, next) => {
     const token = (req.headers.authorization || '').replace('Bearer ', '');
     req.user = jwt.verify(token, SECRET);
     next();
+    console.log(req.user);
   } catch {
     next(new AppError(401, 'Connexion requise'));
   }
